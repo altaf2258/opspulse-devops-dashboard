@@ -93,7 +93,7 @@ function App(){
         </div>
 
         <div className="lower-grid">
-          <section className="panel pipeline-panel"><div className="panel-heading"><div><div className="panel-title">Pipeline activity</div><p>Latest CI/CD workflow execution</p></div><span className="workflow-chip"><Github size={13}/> GitHub Actions</span></div>
+          <section className="panel pipeline-panel"><div className="panel-heading"><div><div className="panel-title">Pipeline activity</div><p>Latest CI/CD workflow execution</p></div><span className="workflow-chip"><GitPullRequest size={13}/> GitHub Actions</span></div>
             <div className="pipeline-flow"><div className="pipeline-step done"><div><Check size={16}/></div><b>Checkout</b><small>12 sec</small></div><span className="connector done-line"/><div className="pipeline-step done"><div><Check size={16}/></div><b>Build</b><small>48 sec</small></div><span className="connector done-line"/><div className="pipeline-step done"><div><Check size={16}/></div><b>Test</b><small>31 sec</small></div><span className="connector done-line"/><div className="pipeline-step current"><div><Box size={16}/></div><b>Docker</b><small>In progress</small></div><span className="connector"/><div className="pipeline-step waiting"><div><Rocket size={16}/></div><b>Deploy</b><small>Waiting</small></div></div>
             <div className="pipeline-meta"><span><GitBranch size={13}/> main <span className="meta-divider">·</span> <GitCommitHorizontal size={13}/> a81f2c9</span><span className="running-tag"><span/> RUNNING · 1m 31s</span></div>
           </section>
