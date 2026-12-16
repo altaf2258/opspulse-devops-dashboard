@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   Activity, AlertTriangle, ArrowDownRight, ArrowUpRight, Bell, Box, Check,
   CheckCircle2, ChevronDown, CircleDot, Clock3, Cloud, Code2, Command,
-  Cpu, Database, ExternalLink, GitBranch, GitCommitHorizontal, Github,
+  Cpu, Database, ExternalLink, GitBranch, GitCommitHorizontal, GitPullRequest,
   HardDrive, LayoutDashboard, Menu, MoreHorizontal, Play, Plus, RefreshCw,
   Rocket, Search, Server, Settings, ShieldCheck, Terminal, Wifi, X, Zap
 } from 'lucide-react';
